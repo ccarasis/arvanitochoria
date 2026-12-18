@@ -97,90 +97,124 @@ window.archiveClips = [
 
         type: 'clip'
     },
-    
-{
-    id: 'berbati-name-change',
 
-    youtubeId: '9eZdczb-0s4',
-
-    title: {
-        en: 'Berbati or Prosymna? The Persistence of a Village Name',
-        el: 'Μπερμπάτι ή Πρόσυμνα; Η Διατήρηση του Ονόματος ενός Χωριού'
-    },
-
-    description: {
-        en: 'Mrs. Marina Papadima describes how the locals still call their village by its Arvanite name',
-        el: 'Η κυρία Μαρίνα Παπαδήμα περιγράφει πώς οι ντόπιοι αποκαλούν ακόμα το χωριό τους με το αρβανίτικο όνομά του.'
-    },
-
-    village: 'Berbati',
-
-    categories: ['language', 'history'],
-
-    tags: [
-        'Place Names',
-        'Village Renaming',
-        'Cultural Identity',
-        'Collective Memory'
-    ],
-
-    type: 'clip'
-},
     {
-    id: 'wedding_song',
+        id: 'berbati-name-change',
 
-    youtubeId: 'hydYm8Ps9s8',
+        youtubeId: '9eZdczb-0s4',
 
-    title: {
-        en: 'A Wedding Song',
-        el: 'Ένα γαμήλιο τραγούδι'
+        title: {
+            en: 'Berbati or Prosymna? The Persistence of a Village Name',
+            el: 'Μπερμπάτι ή Πρόσυμνα; Η Διατήρηση του Ονόματος ενός Χωριού'
+        },
+
+        description: {
+            en: 'Mrs. Marina Papadima describes how the locals still call their village by its Arvanite name',
+            el: 'Η κυρία Μαρίνα Παπαδήμα περιγράφει πώς οι ντόπιοι αποκαλούν ακόμα το χωριό τους με το αρβανίτικο όνομά του.'
+        },
+
+        village: 'Berbati',
+
+        categories: ['language', 'history'],
+
+        tags: [
+            'Place Names',
+            'Village Renaming',
+            'Cultural Identity',
+            'Collective Memory'
+        ],
+
+        type: 'clip'
     },
 
-    description: {
-        en: 'Neighbors in Gerbesi reminisce and sing a traditional Arvanitika wedding song together',
-        el: 'Γείτονες στο Γκέρμπεσι αναπολούν και τραγουδούν μαζί ένα παραδοσιακό αρβανίτικο γαμήλιο τραγούδι.'
+    {
+        id: 'wedding_song',
+
+        youtubeId: 'hydYm8Ps9s8',
+
+        title: {
+            en: 'A Wedding Song',
+            el: 'Ένα γαμήλιο τραγούδι'
+        },
+
+        description: {
+            en: 'Neighbors in Gerbesi reminisce and sing a traditional Arvanitika wedding song together',
+            el: 'Γείτονες στο Γκέρμπεσι αναπολούν και τραγουδούν μαζί ένα παραδοσιακό αρβανίτικο γαμήλιο τραγούδι.'
+        },
+
+        village: 'Gerbesi',
+
+        categories: ['language', 'history', 'community'],
+
+        tags: [
+            'Arvanitika',
+            'Folk Songs',
+            'Tradition',
+            'Collective Memory'
+        ],
+
+        type: 'clip'
     },
 
-    village: 'Gerbesi',
+    {
+        id: 'Youth_Perspective',
 
-    categories: ['language', 'history','community'],
+        youtubeId: '_cakmKzlZEo',
 
-    tags: [
-        'Arvanitika',
-        'Folk Songs',
-        'Tradition',
-        'Collective Memory'
-    ],
+        title: {
+            en: 'Youth Perspective',
+            el: 'Η οπτική των νέων'
+        },
 
-    type: 'clip'
-},
- {
-    id: 'Youth_Perspective',
+        description: {
+            en: 'Two young men from Gerbesi talk about their perspectives on traditional farming.',
+            el: 'Δύο νέοι από το Γκερμπέσι μιλούν για τις απόψεις τους σχετικά με την παραδοσιακή γεωργία.'
+        },
 
-    youtubeId: '_cakmKzlZEo',
+        village: 'Gerbesi',
 
-    title: {
-        en: 'Youth Perspective',
-        el: 'Η οπτική των νέων'
+        categories: ['history', 'land'],
+
+        tags: [
+            'Rural Life',
+            'Land',
+            'Agriculture',
+            'Youth'
+        ],
+
+        type: 'clip'
     },
 
-    description: {
-        en: 'Two young men from Gerbesi talk about their perspectives on traditional farming.',
-        el: 'Δύο νέοι από το Γκερμπέσι μιλούν για τις απόψεις τους σχετικά με την παραδοσιακή γεωργία.'
-    },
+    {
+        id: 'limnes-arvanite-history',
 
-    village: 'Gerbesi',
+        youtubeId: '605uuCdJBB0',
 
-    categories: [ 'history','land'],
+        title: {
+            en: 'Arvanite History Through Living Memory',
+            el: 'Η Ιστορία των Αρβανιτών μέσα από τη Ζωντανή Μνήμη'
+        },
 
-    tags: [
-        'Rural Life',
-        'Land',
-        'Agriculture',
-        'Youth'
-    ],
+        description: {
+            en: 'The local priest of Limnes shares his understanding of the history of Arvanite settlement on Mt. Arachnaio and reflects on the preservation of Arvanitika through oral tradition, religious hymns, and traditional village songs, including those associated with the Church of the Presentation of Christ.',
+            el: 'Ο ιερέας του χωριού των Λιμνών αφηγείται την ιστορία της εγκατάστασης των Αρβανιτών στο Όρος Αραχναίο, όπως αυτή διατηρείται στη συλλογική μνήμη, και αναφέρεται στη διατήρηση της αρβανίτικης γλώσσας μέσω της προφορικής παράδοσης, των θρησκευτικών ύμνων και των παραδοσιακών τραγουδιών του χωριού, μεταξύ των οποίων και εκείνα που συνδέονται με τον Ιερό Ναό της Υπαπαντής του Χριστού.'
+        },
 
-    type: 'clip'
-}
+        village: 'Limnes',
+
+        categories: ['history', 'language', 'community'],
+
+        tags: [
+            'Oral History',
+            'Collective Memory',
+            'Arvanitika',
+            'Language Preservation',
+            'Religion',
+            'Folk Songs',
+            'Tradition'
+        ],
+
+        type: 'clip'
+    }
 
 ];
