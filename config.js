@@ -58,12 +58,13 @@ var config = {
             title: 'The Eight Arvanitochoria of Mt. Arachnaio',
             videoId: '9eZdczb-0s4',
             description: 'Situated along the highest peak of the Argolis region of the Peloponnese, eight Arvanitochoria have existed on Mt. Arachnaio for over six centuries. Although 20th-century state campaigns officially renamed them, residents still overwhelmingly use their traditional Arvanite toponyms: Aggelokastro, Berbati, Bardi, Dousia, Limnes, Gerbesi, Manesi, and Xeli.',
-     location: {
-    center: [22.920, 37.685],
-    zoom: 11.7,
-    pitch: 55,
-    bearing: 0
-}     },
+            location: {
+                center: [22.920, 37.685],
+                zoom: 11.7,
+                pitch: 55,
+                bearing: 0
+            }
+        },
 
         {
             id: 'chapter-1-rooted',
@@ -79,19 +80,33 @@ var config = {
             }
         },
 
- {
-    id: 'history-intro',
-    videoId: "vyt6NhjoTzY",
-    alignment: 'left',
-    title: 'A Brief History of Mt. Arachnaio',
-    description: `Mt. Arachnaio has a rich history stretching back to antiquity. For generations, the mountain's villages were shaped by networks of pastoral pathways, agricultural lands, and traditional land boundaries that defined how communities lived and worked across the landscape. According to local oral histories, paved roads were not introduced to the area until the late 1970s. These memories offer insight into a landscape once navigated by footpath and longstanding local knowledge of the land.`,
-    location: {
-        center: [22.947, 37.678],
-        zoom: 16,
-        pitch: 65,
-        bearing: -10
-    }
-},
+        {
+            id: 'history-intro',
+            videoId: 'vyt6NhjoTzY',
+            alignment: 'left',
+            title: 'A Brief History of Mt. Arachnaio',
+            description: `Mt. Arachnaio has a rich history stretching back to antiquity. For generations, the mountain's villages were shaped by networks of pastoral pathways, agricultural lands, and traditional land boundaries that defined how communities lived and worked across the landscape. According to local oral histories, paved roads were not introduced to the area until the late 1970s. These memories offer insight into a landscape once navigated by footpath and longstanding local knowledge of the land.`,
+            location: {
+                center: [22.947, 37.678],
+                zoom: 16,
+                pitch: 65,
+                bearing: -10
+            }
+        },
+
+        {
+            id: 'history-limnes',
+            alignment: 'right',
+            videoId: '605uuCdJBB0',
+            title: 'Arvanite History Through Living Memory',
+            description: `Oral histories offer insight into how the Arvanites of Mt. Arachnaio understand their origins, linguistic heritage, and cultural traditions. In this interview, the local priest from Limnes recounts the settlement of Arvanites across the mountain and reflects on the preservation of Arvanitika through oral transmission, religious hymns, and traditional village songs. His account offers a perspective on the mountain's history as remembered and passed down through generations.`,
+            location: {
+                center: [22.8806, 37.7125],
+                zoom: 14.5,
+                pitch: 55,
+                bearing: 0
+            }
+        },
 
         {
             id: 'chapter-2-geography-ancient',
@@ -159,7 +174,8 @@ Because instruction was conducted exclusively in Greek, the schoolyard often bec
                 bearing: 0
             }
         },
-           {
+
+        {
             id: 'Ag-intro',
             alignment: 'left',
             title: 'Wheat & Tobacco',
@@ -171,9 +187,10 @@ Because instruction was conducted exclusively in Greek, the schoolyard often bec
                 bearing: -10
             }
         },
-          {
-          id: 'Ch-4-Citrus-Shift',
-              alignment: 'right',
+
+        {
+            id: 'Ch-4-Citrus-Shift',
+            alignment: 'right',
             title: 'Oranges at the Market',
             description: 'Over time, orange groves took over the valley below, and the local market for mountain crops dried up. Almost every family still tends their olives today, but the move toward growing citrus for the global market down in the plain changed mountain life forever, spurring population loss and shifting families away from collective labor. ',
             location: {
@@ -231,7 +248,12 @@ config.translations = {
                 title: 'Μια Σύντομη Ιστορία του Όρους Αραχναίου'
             },
 
-            'chapter-2-geography-acient': {
+            'history-limnes': {
+                title: 'Η Ιστορία των Αρβανιτών μέσα από τη Ζωντανή Μνήμη',
+                description: 'Στις Λίμνες, οι προφορικές μαρτυρίες προσφέρουν μια εικόνα του τρόπου με τον οποίο οι Αρβανίτες του Όρους Αραχναίου αντιλαμβάνονται την καταγωγή τους, τη γλωσσική τους κληρονομιά και τις πολιτισμικές τους παραδόσεις. Στη συνέντευξη αυτή, ένας κάτοικος του χωριού αφηγείται την εγκατάσταση των Αρβανιτών στο βουνό και αναφέρεται στη διατήρηση της αρβανίτικης γλώσσας μέσω της προφορικής παράδοσης, των θρησκευτικών ύμνων και των παραδοσιακών τραγουδιών του χωριού. Η μαρτυρία του προσφέρει μια οπτική της ιστορίας του βουνού, όπως αυτή διατηρείται στη μνήμη και μεταδίδεται από γενιά σε γενιά.'
+            },
+
+            'chapter-2-geography-ancient': {
                 title: 'Αρχαία Ερείπια'
             },
 
@@ -250,20 +272,17 @@ config.translations = {
             'chapter-3-Schools': {
                 title: 'Τα Σχολεία'
             },
-            
+
             'Ag-intro': {
                 title: 'Σιτάρι και Καπνός'
             },
-            
+
             'Ch-4-Citrus-Shift': {
                 title: 'Πορτοκάλια στην Αγορά'
             },
-            
 
         }
 
     }
 
 };
-
-
