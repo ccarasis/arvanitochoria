@@ -282,6 +282,38 @@ window.archiveClips = [
         ],
 
         type: 'clip'
+    },
+        
+    {
+        id: 'dousia-education-against-expectations',
+
+        youtubeId: 'hVtN7hlYeQM',
+
+        title: {
+            en: 'Education Against Expectations',
+            el: 'Εκπαίδευση ενάντια στις κοινωνικές προσδοκίες'
+        },
+
+        description: {
+            en: 'Maria from Dousia recalls the challenges she faced in pursuing her education at a time when young women were expected to marry and start families. Her testimony highlights gendered barriers to education, her mother’s advocacy, and her own determination to continue her studies.',
+            el: 'Η Μαρία από τη Ντούσια ανακαλεί τις δυσκολίες που αντιμετώπισε στην προσπάθειά της να συνεχίσει την εκπαίδευσή της, σε μια εποχή που οι κοινωνικές προσδοκίες ήθελαν τις νέες γυναίκες να παντρεύονται και να δημιουργούν οικογένεια. Η μαρτυρία της αναδεικνύει τα εμπόδια στην εκπαίδευση λόγω φύλου, τη στήριξη της μητέρας της και τη δική της αποφασιστικότητα να συνεχίσει τις σπουδές της.'
+        },
+
+        village: 'Dousia',
+
+        categories: ['community', 'history'],
+
+        tags: [
+            'Education',
+            'Schools',
+            'Gender Roles',
+            'Women',
+            'Family',
+            'Oral History',
+            'Collective Memory'
+        ],
+
+        type: 'clip'
     }
 
 ];
