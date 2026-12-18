@@ -250,6 +250,39 @@ window.archiveClips = [
         ],
 
         type: 'clip'
+    },
+    {
+        id: 'limnes-shared-meal',
+
+        youtubeId: 'ZVLxbXznHn8',
+
+        title: {
+            en: 'A Shared Meal',
+            el: 'Ένα Κοινό Γεύμα'
+        },
+
+        description: {
+            en: 'An oral history reflecting on traditional food practices, neighborhood gatherings, and the changing rhythms of communal life in the Arvanitochoria. The speaker recalls a time when simple meals and everyday social interactions shaped village life.',
+            el: 'Μια προφορική μαρτυρία για τις παραδοσιακές διατροφικές συνήθειες, τις συναντήσεις των γειτόνων και τις αλλαγές στους ρυθμούς της κοινοτικής ζωής στα Αρβανιτοχώρια. Η μαρτυρία ανακαλεί μια εποχή κατά την οποία τα απλά γεύματα και οι καθημερινές κοινωνικές συναναστροφές διαμόρφωναν τη ζωή του χωριού.'
+        },
+
+        village: 'Limnes',
+
+        categories: ['community', 'history'],
+
+        tags: [
+            'Traditional Food',
+            'Communal Life',
+            'Neighborhoods',
+            'Shared Spaces',
+            'Everyday Life',
+            'Collective Memory',
+            'Social Change',
+            'Rural Life'
+        ],
+
+        type: 'clip'
     }
 
 ];
+
