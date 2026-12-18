@@ -217,4 +217,39 @@ window.archiveClips = [
         type: 'clip'
     }
 
+
+,
+    {
+        id: 'limnes-wild-greens',
+
+        youtubeId: 'yLAIVden4sw',
+
+        title: {
+            en: 'Wild Greens & Traditional Ecological Knowledge',
+            el: 'Άγρια Χόρτα και Παραδοσιακή Οικολογική Γνώση'
+        },
+
+        description: {
+    en: 'A woman who grew up in Limnes and now lives in Monastiraki recalls the Arvanitika names of wild edible greens and the knowledge passed down from previous generations. The conversation illustrates the relationship between language, traditional foraging practices, and local knowledge of the mountain landscape.',
+    el: 'Μια γυναίκα που μεγάλωσε στις Λίμνες και σήμερα κατοικεί στο Μοναστηράκι θυμάται τις αρβανίτικες ονομασίες των άγριων βρώσιμων χόρτων και τις γνώσεις που μεταδόθηκαν από τις προηγούμενες γενιές. Η συζήτηση αναδεικνύει τη σχέση μεταξύ της γλώσσας, των παραδοσιακών πρακτικών συλλογής άγριων χόρτων και της τοπικής γνώσης του ορεινού τοπίου.'
+},
+
+        village: 'Limnes',
+
+        categories: ['language', 'land'],
+
+        tags: [
+            'Arvanitika',
+            'Language',
+            'Wild Greens',
+            'Foraging',
+            'Traditional Ecological Knowledge',
+            'Intergenerational Knowledge',
+            'Rural Life',
+            'Landscape'
+        ],
+
+        type: 'clip'
+    }
+
 ];
