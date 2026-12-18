@@ -100,12 +100,12 @@ var config = {
             videoId: '605uuCdJBB0',
             title: 'Arvanite History Through Living Memory',
             description: `Oral histories offer insight into how the Arvanites of Mt. Arachnaio understand their origins, linguistic heritage, and cultural traditions. In this interview, the local priest from Limnes recounts the settlement of Arvanites across the mountain and reflects on the preservation of Arvanitika through oral transmission, religious hymns, and traditional village songs. His account offers a perspective on the mountain's history as remembered and passed down through generations.`,
-           location: {
-    center: [22.879771316458896, 37.7144278564232],
-    zoom: 18.5,
-    pitch: 45,
-    bearing: 0
-}
+            location: {
+                center: [22.879771316458896, 37.7144278564232],
+                zoom: 18.5,
+                pitch: 45,
+                bearing: 0
+            }
         },
 
         {
@@ -199,7 +199,8 @@ Because instruction was conducted exclusively in Greek, the schoolyard often bec
                 pitch: 65,
                 bearing: -10
             }
-     
+        },
+
         {
             id: 'Ch-4-Horta',
             alignment: 'left',
@@ -293,12 +294,14 @@ config.translations = {
             'Ch-4-Citrus-Shift': {
                 title: 'Πορτοκάλια στην Αγορά'
             },
-            
+
             'Ch-4-Horta': {
                 title: 'Χόρτα',
                 description: 'Πέρα από τα καλλιεργημένα χωράφια και τους ελαιώνες, το ορεινό τοπίο εμπεριέχει την οικολογική γνώση πολλών γενεών. Η γνώση του ποια άγρια χόρτα ήταν βρώσιμα, πού μπορούσε κανείς να τα βρει και πώς ονομάζονταν αποτελούσε μέρος της καθημερινής ζωής στα Αρβανιτοχώρια. Η γνώση αυτή μεταδιδόταν από γενιά σε γενιά, συχνά μέσα από τα αρβανίτικα. Καθώς η γλώσσα απειλείται ολοένα και περισσότερο με εξαφάνιση, κινδυνεύει να χαθεί και το λεξιλόγιο μέσα από το οποίο γενιές ανθρώπων κατανοούσαν το φυσικό τους περιβάλλον και αλληλεπιδρούσαν με αυτό.'
             },
 
         }
+
+    }
 
 };
