@@ -199,6 +199,19 @@ Because instruction was conducted exclusively in Greek, the schoolyard often bec
                 pitch: 65,
                 bearing: -10
             }
+     
+        {
+            id: 'Ch-4-Horta',
+            alignment: 'left',
+            videoId: 'yLAIVden4sw',
+            title: 'Horta',
+            description: 'Beyond cultivated fields and olive groves, the mountain landscape holds generations of ecological knowledge. Knowing which wild greens were edible, where to find them, and what to call them was part of everyday life in the Arvanitochoria. This knowledge was passed down through generations, often in Arvanitika. As the language becomes increasingly endangered, so too does the vocabulary through which generations have understood and interacted with their environment.',
+            location: {
+                center: [22.890, 37.720],
+                zoom: 15.5,
+                pitch: 65,
+                bearing: -10
+            }
         },
 
     ]
@@ -279,6 +292,11 @@ config.translations = {
 
             'Ch-4-Citrus-Shift': {
                 title: 'Πορτοκάλια στην Αγορά'
+            },
+            
+            'Ch-4-Horta': {
+                title: 'Χόρτα',
+                description: 'Πέρα από τα καλλιεργημένα χωράφια και τους ελαιώνες, το ορεινό τοπίο εμπεριέχει την οικολογική γνώση πολλών γενεών. Η γνώση του ποια άγρια χόρτα ήταν βρώσιμα, πού μπορούσε κανείς να τα βρει και πώς ονομάζονταν αποτελούσε μέρος της καθημερινής ζωής στα Αρβανιτοχώρια. Η γνώση αυτή μεταδιδόταν από γενιά σε γενιά, συχνά μέσα από τα αρβανίτικα. Καθώς η γλώσσα απειλείται ολοένα και περισσότερο με εξαφάνιση, κινδυνεύει να χαθεί και το λεξιλόγιο μέσα από το οποίο γενιές ανθρώπων κατανοούσαν το φυσικό τους περιβάλλον και αλληλεπιδρούσαν με αυτό.'
             },
 
         }
