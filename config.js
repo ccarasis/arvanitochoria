@@ -301,6 +301,4 @@ config.translations = {
 
         }
 
-    }
-
 };
