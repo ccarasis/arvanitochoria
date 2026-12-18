@@ -176,6 +176,20 @@ Because instruction was conducted exclusively in Greek, the schoolyard often bec
         },
 
         {
+            id: 'chapter-3-Shared-Meal',
+            alignment: 'left',
+            videoId: 'ZVLxbXznHn8',
+            title: 'A Shared Meal',
+            description: 'In the Arvanitochoria, it was common for neighbors to gather outside their homes, sharing conversation and passing the time together. Daily meals were often simple and shared, reflecting the agricultural resources available to families and the communal spirit of the mountain. The relationships that grew from these small clusters of homes were what sustained village life.',
+            location: {
+                center: [22.882900823208328, 37.71380685894058],
+                zoom: 18.5,
+                pitch: 55,
+                bearing: 0
+            }
+        },
+
+        {
             id: 'Ag-intro',
             alignment: 'left',
             title: 'Wheat & Tobacco',
@@ -285,6 +299,11 @@ config.translations = {
 
             'chapter-3-Schools': {
                 title: 'Τα Σχολεία'
+            },
+            
+            'chapter-3-Shared-Meal': {
+                title: 'Ένα Κοινό Γεύμα',
+                description: 'Στα Αρβανιτοχώρια, ήταν συνηθισμένο οι γείτονες να συγκεντρώνονται έξω από τα σπίτια τους, να συζητούν και να περνούν χρόνο μαζί. Τα καθημερινά γεύματα ήταν συχνά απλά και οι άνθρωποι τα μοιράζονταν μεταξύ τους, αντανακλώντας τους διαθέσιμους γεωργικούς πόρους των οικογενειών και το κοινοτικό πνεύμα του βουνού. Οι σχέσεις που αναπτύσσονταν μέσα σε αυτές τις μικρές ομάδες σπιτιών ήταν εκείνες που διατηρούσαν ζωντανή τη ζωή του χωριού.'
             },
 
             'Ag-intro': {
