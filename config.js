@@ -188,6 +188,20 @@ Because instruction was conducted exclusively in Greek, the schoolyard often bec
                 bearing: 0
             }
         },
+        
+        {
+            id: 'chapter-3-Wedding-Song',
+            alignment: 'right',
+            videoId: 'hydYm8Ps9s8',
+            title: 'A Wedding Song',
+            description: 'In the Arvanitochoria, songs were an important part of weddings, celebrations, and communal gatherings. Passed down orally through generations, these songs carried both the language and the cultural traditions of the villages. In Gerbesi, neighbors gather to reminisce and sing a traditional Arvanitika wedding song, preserving a piece of their shared cultural memory.',
+            location: {
+                center: [22.84377225294743, 37.661618337605226],
+                zoom: 18.5,
+                pitch: 55,
+                bearing: 0
+            }
+        },
 
         {
             id: 'Ag-intro',
@@ -226,6 +240,20 @@ Because instruction was conducted exclusively in Greek, the schoolyard often bec
                 zoom: 15.5,
                 pitch: 65,
                 bearing: -10
+            }
+        },
+        
+        {
+            id: 'Ch-4-Youth-Perspective',
+            alignment: 'right',
+            videoId: '_cakmKzlZEo',
+            title: 'Youth Perspective',
+            description: "The agricultural landscape of the Arvanitochoria continues to hold meaning for younger generations. While much of the mountain's history is remembered through the experiences of its elders, the perspectives of its youth offer insight into the evolving relationship between people and the land. Two young men from Gerbesi share their perspectives on traditional farming, bringing a contemporary voice to the agricultural history of the mountain.",
+            location: {
+                center: [22.8420811201539, 37.66536166553203],
+                zoom: 15.5,
+                pitch: 65,
+                bearing: 0
             }
         },
 
@@ -304,6 +332,16 @@ config.translations = {
             'chapter-3-Shared-Meal': {
                 title: 'Ένα Κοινό Γεύμα',
                 description: 'Στα Αρβανιτοχώρια, ήταν συνηθισμένο οι γείτονες να συγκεντρώνονται έξω από τα σπίτια τους, να συζητούν και να περνούν χρόνο μαζί. Τα καθημερινά γεύματα ήταν συχνά απλά και οι άνθρωποι τα μοιράζονταν μεταξύ τους, αντανακλώντας τους διαθέσιμους γεωργικούς πόρους των οικογενειών και το κοινοτικό πνεύμα του βουνού. Οι σχέσεις που αναπτύσσονταν μέσα σε αυτές τις μικρές ομάδες σπιτιών ήταν εκείνες που διατηρούσαν ζωντανή τη ζωή του χωριού.'
+            },
+            
+            'chapter-3-Wedding-Song': {
+                title: 'Ένα Γαμήλιο Τραγούδι',
+                description: 'Στα Αρβανιτοχώρια, τα τραγούδια αποτελούσαν σημαντικό μέρος των γάμων, των γιορτών και των κοινοτικών συγκεντρώσεων. Μέσα από την προφορική μετάδοσή τους από γενιά σε γενιά, τα τραγούδια αυτά διατηρούσαν τόσο τη γλώσσα όσο και τις πολιτισμικές παραδόσεις των χωριών. Στο Γκέρμπεσι, γείτονες συγκεντρώνονται, αναπολούν το παρελθόν και τραγουδούν ένα παραδοσιακό αρβανίτικο γαμήλιο τραγούδι, διατηρώντας ζωντανό ένα κομμάτι της συλλογικής τους μνήμης.'
+            },
+
+            'Ch-4-Youth-Perspective': {
+                title: 'Η Οπτική των Νέων',
+                description: 'Το αγροτικό τοπίο των Αρβανιτοχωρίων εξακολουθεί να έχει σημασία για τις νεότερες γενιές. Ενώ μεγάλο μέρος της ιστορίας του βουνού διατηρείται στη μνήμη μέσα από τις εμπειρίες των μεγαλύτερων σε ηλικία κατοίκων, οι απόψεις των νέων προσφέρουν μια εικόνα της εξελισσόμενης σχέσης μεταξύ των ανθρώπων και της γης. Δύο νέοι από το Γκέρμπεσι μοιράζονται τις απόψεις τους σχετικά με την παραδοσιακή γεωργία, προσφέροντας μια σύγχρονη φωνή στην αγροτική ιστορία του βουνού.'
             },
 
             'Ag-intro': {
